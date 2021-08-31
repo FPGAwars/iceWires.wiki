@@ -27,6 +27,10 @@ Find **information about collections** and **how to install** them on this link:
 
 # Using the collection
 
+There are blocks for **extracting bits** from the Buses, **adding wires** to the Buses, **reversing the wires** in a bus, getting the **sign bit**, **shifting** right or left... All the operations are passive: they are implemented using only wires
+
+## Split: Extracting bits from a Bus
+
 # TODO
 
 -------
