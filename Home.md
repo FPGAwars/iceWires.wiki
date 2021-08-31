@@ -6,7 +6,7 @@ In this collection you will find **blocks** for working with **wires** and **bus
 
 These are examples of some blocks of this collection:
 
-![]()
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/intro-01.svg)
 
 # Installation in Icestudio  
 
