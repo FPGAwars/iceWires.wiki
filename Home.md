@@ -8,7 +8,19 @@ These are examples of some blocks of this collection:
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/intro-01.svg)
 
+# Contents
+
+* [Introduction](#introduction)  
+* [Installation in Icestudio](#installation-in-icestudio)  
+* [Using the collection](#using-the-collection)  
+
 # Installation in Icestudio  
+
+The **collections** are a groups of folders containing blocks, examples, translation and images compressed into a **.ZIP file**. You can learn more about this organization on this wiki section: [Organization of the collections](#organization-of-the-collection)  
+
+To install the **iceK** collection you can **download the ZIP file** from the [latest release](https://github.com/FPGAwars/iceK/releases) (click on Sorce code (zip)). Or if you want to have the latest changes, get the ZIP directly from the repository (main branch): [icek-main.zip](https://github.com/FPGAwars/iceK/archive/refs/heads/main.zip). You can also **clone the repo** and use the collection from there, or **fork the repo** and **clone it** if you want to **contribute**
+
+# Using the collection
 
 # TODO
 
