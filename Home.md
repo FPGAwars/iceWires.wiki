@@ -1,5 +1,12 @@
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/Logo/iceWires-collection-github.png)
 
+# Contents
+
+* [Introduction](#introduction)  
+* [Installation in Icestudio](#installation-in-icestudio)  
+* [Using the collection](#using-the-collection)  
+
+
 # Introduction
 
 In this collection you will find **blocks** for working with **wires** and **buses** of different sizes. Use it in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). All the blocks in this collection are **passive**: There are no active components (gates, flip-flips, etc), but just **simple operations with wires** (joining, spliting, rearranging...)
@@ -7,12 +14,6 @@ In this collection you will find **blocks** for working with **wires** and **bus
 These are examples of some blocks of this collection:
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/intro-01.svg)
-
-# Contents
-
-* [Introduction](#introduction)  
-* [Installation in Icestudio](#installation-in-icestudio)  
-* [Using the collection](#using-the-collection)  
 
 # Installation in Icestudio  
 
