@@ -6,6 +6,7 @@
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download)  
 * [Using the collection](#using-the-collection)  
+  * [Split: Extracting bits from a bus](#split-extracting-bits-from-a-bus)  
 
 
 # Introduction
