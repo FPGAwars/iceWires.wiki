@@ -17,9 +17,12 @@ These are examples of some blocks of this collection:
 
 # Installation in Icestudio  
 
-The **collections** are a groups of folders containing blocks, examples, translation and images compressed into a **.ZIP file**. You can learn more about this organization on this wiki section: [Organization of the collections](#organization-of-the-collection)  
+Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the icewires collection instead
 
-To install the **iceK** collection you can **download the ZIP file** from the [latest release](https://github.com/FPGAwars/iceK/releases) (click on Sorce code (zip)). Or if you want to have the latest changes, get the ZIP directly from the repository (main branch): [icek-main.zip](https://github.com/FPGAwars/iceK/archive/refs/heads/main.zip). You can also **clone the repo** and use the collection from there, or **fork the repo** and **clone it** if you want to **contribute**
+### Quick Download:
+* Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceWires/releases)
+* ...or get the ZIP file with the **latest changes** from the main branch: [iceWires-main.zip](https://github.com/FPGAwars/iceWires/archive/refs/heads/main.zip)
+
 
 # Using the collection
 
