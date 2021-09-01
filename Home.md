@@ -53,7 +53,13 @@ The Split blocks with the sufix **-all** mean that all the wires in the bus are 
 
 ### Example 1: Using the Bus-2-Split-all Block
 
+This example is available on the **File/Examples/03-Split/Alhmabra-II** folder. The **two buttons** of the Alhambra-II board are shown on the **LEDs 7** and **0** respectivelly. This functionality can be implemented in different ways. In this examples a **2-bits Bus Split-all** block is used
+
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-05.png)
+
+The two buttons are read in a 2-bits Bus that is split into its two independent bits. The Most significant bit is shown on LED7 and the Less Significan Bit on the LED0
+
+### Example 2: Using the Split 1-4 block
 
 TODO
 * Example 2
