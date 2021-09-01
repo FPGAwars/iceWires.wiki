@@ -42,8 +42,11 @@ This is another example: the **Split-5-2** block. **The 7-bits input bus** is sp
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-02.png)
 
+Other Split blocks have more than two outputs. For example, the **Split 3-8-8 block** has a **19-bits** input bus that is split into **three** sub-buses of **3**, **8** and **8** bits:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-03.png)
+
 TODO
-* Split-3-8-8
 * Bus5: Split-all
 * Example 1
 * Example 2
