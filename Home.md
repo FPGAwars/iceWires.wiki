@@ -88,11 +88,10 @@ You can **double click** on the block for displaying its implementation:
 
 The **Join blocks** allow us to **group together input buses** to form a bigger **output Bus**. They are the opposite to the Split blocks. In this picture the **Join-1-3 block** is shown:
 
-![]()
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-01.png)
 
 
 TODO
-* Join-1-3
 
 
 # TODO
