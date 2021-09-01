@@ -53,6 +53,8 @@ The Split blocks with the sufix **-all** mean that all the wires in the bus are 
 
 ### Example 1: Using the Bus-2-Split-all Block
 
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-05.png)
+
 TODO
 * Example 2
 * Join
