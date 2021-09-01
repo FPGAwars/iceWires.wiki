@@ -8,7 +8,8 @@
 * [Using the collection](#using-the-collection)  
   * [Split: Extracting bits from a bus](#split-extracting-bits-from-a-bus)  
     * [Example 1: Using the Bus-2 Split-all block](#example-1-using-the-bus-2-split-all-block)  
-    * [Example 2: Using the Split 1-4 block](https://github.com/FPGAwars/iceWires/wiki#example-2-using-the-split-1-4-block)  
+    * [Example 2: Using the Split 1-4 block](#example-2-using-the-split-1-4-block)  
+  * [Implementation](#implementation)
 
 
 # Introduction
