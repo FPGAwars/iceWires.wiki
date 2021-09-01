@@ -40,7 +40,7 @@ The 4-bits input bus is **divided into two sub-buses** of sizes **1** and **3 bi
 
 This is another example: the **Split-5-2** block. **The 7-bits input bus** is split into **two** sub-buses of **5** and **2 bits** respectivelly
 
-(Figure)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-02.png)
 
 TODO
 
