@@ -10,6 +10,7 @@
     * [Example 1: Using the Bus-2 Split-all block](#example-1-using-the-bus-2-split-all-block)  
     * [Example 2: Using the Split 1-4 block](#example-2-using-the-split-1-4-block)  
   * [Implementation](#implementation)
+  * [Join: Grouping bits into a bus](#join-grouping-bits-into-a-bus)  
 
 
 # Introduction
