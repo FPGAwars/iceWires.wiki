@@ -43,7 +43,7 @@ This is another example: the **Split-5-2** block. **The 7-bits input bus** is sp
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-02.png)
 
 TODO
-* Split-3-4-4
+* Split-3-8-8
 * Bus5: Split-all
 * Example 1
 * Example 2
