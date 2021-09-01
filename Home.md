@@ -62,6 +62,8 @@ The two buttons are read in a 2-bits Bus that is split into its two independent 
 
 ### Example 2: Using the Split 1-4 block
 
+In this example the **Split-1-4** block is used for spliting a **5-bits constant** into two sub-buses of sizes **1** and **4** bits. The MSB bit is shown on **LED7** and the other 4 Less significant bits are shown on the **LEDs 0**,**1**,**2** and **3**
+
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-06.png)
 
 TODO
