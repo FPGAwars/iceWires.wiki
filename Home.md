@@ -71,7 +71,18 @@ In this example the **Split-1-4** block is used for spliting a **5-bits constant
 
 ### Implementation
 
-TODO
+As the Split blocks are foundamental, they all are implemented in **Verilog** (and not from other blocks), using `assign` statements
+
+For **example**,  the **Split-1-4** block is implemented with the following **verilog code**, were `i` is the input bus and `o0` and `o1` the output buses:
+
+```verilog
+assign o1 = i[4];
+assign o0 = i[3:0];
+```
+
+You can **double click** on the block for displaying its implementation:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-07.png)
 
 ## Join: Grouping bits into a Bus
 
