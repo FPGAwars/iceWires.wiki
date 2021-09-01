@@ -38,7 +38,9 @@ The **Split blocks** allow us to have access to the bits from an **input Bus** o
 
 The 4-bits input bus is **divided into two sub-buses** of sizes **1** and **3 bits**. The **1-bit bus** contains the **most significant** bit of the input Bus, and the **3-bits bus** the **less significant** bits
 
-This is another example: the **Split-5-2** block
+This is another example: the **Split-5-2** block. **The 7-bits input bus** is split into **two** sub-buses of **5** and **2 bits** respectivelly
+
+(Figure)
 
 TODO
 
