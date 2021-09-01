@@ -62,8 +62,9 @@ The two buttons are read in a 2-bits Bus that is split into its two independent 
 
 ### Example 2: Using the Split 1-4 block
 
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-06.png)
+
 TODO
-* Example 2
 * Join
 
 ### Implementation
