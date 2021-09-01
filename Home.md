@@ -52,6 +52,7 @@ The Split blocks with the sufix **-all** mean that all the wires in the bus are 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-04.png)
 
+
 ### Example 1: Using the Bus-2-Split-all Block
 
 This example is available on the **File/Examples/03-Split/Alhmabra-II** folder. The **two buttons** of the Alhambra-II board are shown on the **LEDs 7** and **0** respectivelly. This functionality can be implemented in different ways. In this examples a **2-bits Bus Split-all** block is used
@@ -66,10 +67,15 @@ In this example the **Split-1-4** block is used for spliting a **5-bits constant
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-06.png)
 
-TODO
-* Join
-
 ### Implementation
+
+TODO
+
+## Join: Grouping bits into a Bus
+
+TODO
+
+
 
 # TODO
 
