@@ -50,6 +50,8 @@ The Split blocks with the sufix **-all** mean that all the wires in the bus are 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-04.png)
 
+### Example 1: 
+
 TODO
 * Example 1
 * Example 2
