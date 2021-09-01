@@ -46,8 +46,11 @@ Other Split blocks have more than two outputs. For example, the **Split 3-8-8 bl
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-03.png)
 
+The Split blocks with the sufix **-all** mean that all the wires in the bus are accesible in their outputs. This is the **5-bits split-all block**: There are 5 output wires
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-04.png)
+
 TODO
-* Bus5: Split-all
 * Example 1
 * Example 2
 * Join
