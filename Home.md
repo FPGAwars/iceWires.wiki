@@ -32,11 +32,17 @@ There are blocks for **extracting bits** from the Buses, **adding wires** to the
 
 ## Split: Extracting bits from a Bus
 
-The **Split blocks** allow us to have access to the bits from an **input Bus** of N bits. It is easier to explain it by means of examples. In this picture the **Split-1-3 block** is shown.
+The **Split blocks** allow us to have access to the bits from an **input Bus** of N bits. It is easier to explain it by means of examples. In this picture the **Split-1-3 block** is shown:
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-01.png)
 
+The 4-bits input bus is **divided into two sub-buses** of sizes **1** and **3 bits**. The **1-bit bus** contains the **most significant** bit of the input Bus, and the **3-bits bus** the **less significant** bits
 
+This is another example: the **Split-5-2** block
+
+TODO
+
+### Implementation
 
 # TODO
 
