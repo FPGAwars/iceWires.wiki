@@ -92,7 +92,8 @@ The **Join blocks** allow us to **group together input buses** to form a bigger 
 
 
 TODO
-
+* Split-5-2
+* Split 3-8-8 block
 
 # TODO
 
