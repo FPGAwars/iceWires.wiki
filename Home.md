@@ -7,6 +7,7 @@
   * [Quick Downloads](#quick-download)  
 * [Using the collection](#using-the-collection)  
   * [Split: Extracting bits from a bus](#split-extracting-bits-from-a-bus)  
+    * [Example 1: Using the Bus-2 Split-all block](#example-1-using-the-bus-2-split-all-block)  
 
 
 # Introduction
