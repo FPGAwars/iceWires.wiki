@@ -188,7 +188,9 @@ Instead of placing 4 independent wires, we can use the **Copy-4** block:
 
 Using this block, the previous circuit become this new one:
 
-(image)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Copy-03.png)
+
+### Example 6: Turning on 8 LEDs with one button
 
 # TODO
 
