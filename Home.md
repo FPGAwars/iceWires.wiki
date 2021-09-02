@@ -11,6 +11,7 @@
     * [Example 2: Using the Split 1-4 block](#example-2-using-the-split-1-4-block)  
     * [Implementation](#implementation)
   * [Join: Grouping bits into a bus](#join-grouping-bits-into-a-bus)  
+    * [Example 3: Using the bus 2 Join-all block](#example-3-using-the-bus-2-join-all-block)  
 
 
 # Introduction
