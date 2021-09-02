@@ -109,7 +109,11 @@ This example is available on the **File/Examples/04-Join/Alhmabra-II** folder. T
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-05.png)  
 
-### Example 4: xxx
+### Example 4: Using the Join-1-4 block
+
+In this example the **Join-1-4** block is used for joining together a 4-bits constant and the SW1 button into a 5-bits bus. This 5-bits output bus is displayed on 5 LEDs
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-06.png)  
 
 ### Implementation
 
@@ -122,6 +126,8 @@ For **example**,  the **Join-1-4** block is implemented with the following **ver
 ```
 
 You can **double click** on the block for displaying its implementation:
+
+
 
 ![]()
 
