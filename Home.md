@@ -164,7 +164,18 @@ In this **example** two buttons are connected to two LEDs by means of the Bus-2 
 
 ### Implementation
 
-TODO
+The wire and buses blocks are implemented in verilog using the `assign` statement:
+
+```verilog
+assign o = i;
+```
+
+where `o` is the output wire/bus and `i` the input wire/bus
+
+For **example**, in this picture the implementation of the **Bus-2** block is shown:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-06.png)
+
 
 ## Copy: Copying a wire N times
 
