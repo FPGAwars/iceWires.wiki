@@ -131,6 +131,8 @@ You can **double click** on the block for displaying its implementation:
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-07.png)
 
+## Copy: Copying a wire N times
+
 
 # TODO
 
