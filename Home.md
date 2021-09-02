@@ -143,6 +143,12 @@ These two circuits just turn on a LED. In the first one the connection between t
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-02.png)
 
+So, if these circuits are equivalent, **why using the wire/bus blocks?**. For two main reasons:
+
+* **Wiring simplification and fragmentation**: Sometimes the wiring of our design could be complex and difficult for other to understand or modify. By means of the wire/bus blocks this wiring can be simplified and/or fragmented so that long wires are divided in different parts (and these parts can be deleted without having to draw again the whole wire). In this picture you can see an example in wich the constante 1 is connected to the LED, but the wire has been divided into three segments. These segments can be rewired and moved indepently, without affecting the others
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-03.png)
+
 TODO
 
 ## Copy: Copying a wire N times
