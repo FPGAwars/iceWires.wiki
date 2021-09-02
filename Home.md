@@ -185,7 +185,7 @@ When a wire is conected to other, the bit on the first wire is also transmited o
 
 Instead of placing 4 independent wires, we can use the **Copy-4** block:
 
-(image)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Copy-02.png)
 
 Using this block, the previous circuit become this new one:
 
