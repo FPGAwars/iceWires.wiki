@@ -197,6 +197,12 @@ In this example a **Copy-8** block is used for turning on the 8 LEDs when pressi
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Copy-04.png)
 
+### Implementation
+
+The implementation is done by connecting the inputs with a **Join** block. For example, this is how the **Copy-8** is implemented:
+
+(Dibujo)
+
 # TODO
 
 -------
