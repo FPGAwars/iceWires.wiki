@@ -156,7 +156,7 @@ So, if these circuits are equivalent, **why using the wire/bus blocks?**. For tw
 
 ### Example 5: Connecting two buttons to two LEDs
 
-TODO
+In this **example** two buttons are connected to two LEDs by means of the Bus-2 block. Of course, this block is not necessary: the buttons can be connected directly to the LEDs. But this is just an example of use
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-05.png)
 
