@@ -179,6 +179,17 @@ For **example**, in this picture the implementation of the **Bus-2** block is sh
 
 ## Copy: Copying a wire N times
 
+When a wire is conected to other, the bit on the first wire is also transmited on the second wire. For example, if we want to show the **state of one button** on **4 LEDs**, all we need to do is to connect **4 wires** from the button to each LED. **The four wires carry the same bit**
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Copy-01.png)
+
+Instead of placing 4 independent wires, we can use the **Copy-4** block:
+
+(image)
+
+Using this block, the previous circuit become this new one:
+
+(image)
 
 # TODO
 
