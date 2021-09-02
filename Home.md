@@ -137,11 +137,9 @@ You can **double click** on the block for displaying its implementation:
 
 **Auxiliary wires** are Blocks that act like a **wire** or a **Bus**. You can find them on the **Wires menu**. In this picture you can see the **wire block** along with the **Bus-3 block**
 
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-01.png)
 
-
-(Picture)
-* Wire
-* Bus-3
+TODO
 
 
 ## Copy: Copying a wire N times
