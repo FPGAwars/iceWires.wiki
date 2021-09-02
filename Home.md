@@ -19,6 +19,7 @@
   * [Copy: Copying a wire N times](#copy-copying-a-wire-n-times)  
     * [Example 6: Turning on 8 LEDs with one button](#example-6-turning-on-8-leds-with-one-button)  
     * [Implementation](#implementation-3)  
+ 
    
 
 # Introduction
@@ -204,6 +205,7 @@ The implementation is done by connecting the inputs with a **Join** block. For e
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Copy-05.png)
 
+## Sign: Getting the sign
 
 # TODO
 
