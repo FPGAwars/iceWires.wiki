@@ -129,7 +129,7 @@ assign o = {i1, i0};
 You can **double click** on the block for displaying its implementation:
 
 
-![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-06.png)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-07.png)
 
 
 # TODO
