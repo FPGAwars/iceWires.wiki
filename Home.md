@@ -123,18 +123,14 @@ As the Join blocks are foundamental, they all are implemented in **Verilog** (an
 For **example**,  the **Join-1-4** block is implemented with the following **verilog code**, were `i0` and `i1` are the input sub-bus and `o` is the output bus:
 
 ```verilog
-
+assign o = {i1, i0};
 ```
 
 You can **double click** on the block for displaying its implementation:
 
 
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-06.png)
 
-![]()
-
-
-
-TODO
 
 # TODO
 
