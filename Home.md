@@ -15,8 +15,10 @@
     * [Example 4: Using the Join-1-4 block](#example-4-using-the-join-1-4-block)  
   * [Wire/Bus: Auxiliary wires](#wirebus-auxiliary-wires)  
     * [Example 5: Connecting two buttons to two leds](#example-5-connecting-two-buttons-to-two-leds)  
-  * [Copy: Copying a wire N times](#copy-copying-a-wire-n-times)
+    * [Implementation](https://github.com/FPGAwars/iceWires/wiki#implementation-2)  
 
+  * [Copy: Copying a wire N times](#copy-copying-a-wire-n-times)
+   
 
 # Introduction
 
