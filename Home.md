@@ -94,9 +94,11 @@ Another example: The **Join-5-2** Block. Two input buses of sizes **5** and **2 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-02.png)
 
+This is the **Join-3-8-8** Block, the oposite of the Split-3-8-8. The **three input buses** of sizes **3**, **8** and **8** bits are joined to form a **19-bits output bus**
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-03.png)
 
 TODO
-* Split 3-8-8 block
 * Join-all
 
 # TODO
