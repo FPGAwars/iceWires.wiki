@@ -16,7 +16,8 @@
   * [Wire/Bus: Auxiliary wires](#wirebus-auxiliary-wires)  
     * [Example 5: Connecting two buttons to two leds](#example-5-connecting-two-buttons-to-two-leds)  
     * [Implementation](https://github.com/FPGAwars/iceWires/wiki#implementation-2)  
-  * [Copy: Copying a wire N times](#copy-copying-a-wire-n-times)
+  * [Copy: Copying a wire N times](#copy-copying-a-wire-n-times)  
+    * [Example 6: Turning on 8 LEDs with one button](#example-6-turning-on-8-leds-with-one-button)  
    
 
 # Introduction
