@@ -98,8 +98,9 @@ This is the **Join-3-8-8** Block, the oposite of the Split-3-8-8. The **three in
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-03.png)
 
+The sufix **-all** is used for **joining all the input wires** into a Bus. For example, the **bus 5 join-all** block has 5 wires as inputs and a 5-bits output bus
+
 TODO
-* Join-all
 
 # TODO
 
