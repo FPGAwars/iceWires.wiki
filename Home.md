@@ -205,7 +205,7 @@ The implementation is done by connecting the inputs with a **Join** block. For e
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Copy-05.png)
 
-## Sign: Getting the sign
+## Sign: Getting the sign bit
 
 # TODO
 
