@@ -141,10 +141,9 @@ You can **double click** on the block for displaying its implementation:
 
 These two circuits just turn on a LED. In the first one the connection between the 1 constant bit and the LED is direct. In the second the wire block is used. But both circuito are equivalent. **They do exactly the same**, and **consume exactly the same resources** on the FPGA
 
-(Picutre)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-02.png)
 
 TODO
-
 
 ## Copy: Copying a wire N times
 
