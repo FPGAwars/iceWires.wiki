@@ -102,6 +102,16 @@ The sufix **-all** is used for **joining all the input wires** into a Bus. For e
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-04.png)
 
+### Example 3: Using the Bus-2-Join-all Block
+
+TODO
+
+This example is available on the **File/Examples/03-Split/Alhmabra-II** folder. The **two buttons** of the Alhambra-II board are shown on the **LEDs 7** and **0** respectivelly. This functionality can be implemented in different ways. In this examples a **2-bits Bus Split-all** block is used
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-05.png)
+
+The two buttons are read in a 2-bits Bus that is split into its two independent bits. The Most significant bit is shown on LED7 and the Less Significan Bit on the LED0
+
 ### Implementation
 
 As the Join blocks are foundamental, they all are implemented in **Verilog** (and not from other blocks), using `assign` statements
@@ -116,7 +126,7 @@ You can **double click** on the block for displaying its implementation:
 
 ![]()
 
-### Example 3: Using the Bus-2-Join-all Block
+
 
 TODO
 
