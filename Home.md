@@ -13,6 +13,7 @@
   * [Join: Grouping bits into a bus](#join-grouping-bits-into-a-bus)  
     * [Example 3: Using the bus 2 Join-all block](#example-3-using-the-bus-2-join-all-block)  
     * [Example 4: Using the Join-1-4 block](#example-4-using-the-join-1-4-block)  
+  * [Copy: Copying a wire N times](#copy-copying-a-wire-n-times)
 
 
 # Introduction
