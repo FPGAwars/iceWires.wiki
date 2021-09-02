@@ -90,9 +90,12 @@ The **Join blocks** allow us to **group together input buses** to form a bigger 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-01.png)
 
+Another example: The **Join-5-2** Block. Two input buses of sizes **5** and **2 bits** respectivelly are joined into a **7-bits output bus**
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-02.png)
+
 
 TODO
-* Split-5-2
 * Split 3-8-8 block
 * Join-all
 
