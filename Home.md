@@ -193,6 +193,10 @@ Using this block, the previous circuit become this new one:
 
 ### Example 6: Turning on 8 LEDs with one button
 
+In this example a **Copy-8** block is used for turning on the 8 LEDs when pressing the SW1 button
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Copy-04.png)
+
 # TODO
 
 -------
