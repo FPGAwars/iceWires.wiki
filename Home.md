@@ -149,6 +149,11 @@ So, if these circuits are equivalent, **why using the wire/bus blocks?**. For tw
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-03.png)
 
+* **Direct conection of an input label with an output label**. The labels are used for connecting the blocks of our circuits without visible wires, making our design more clean. **The labels can be connected only to blocks**, but not between them. Sometimes we could need to connect an **input label** directly to an **output label**. It can be achieve by means of the wire/bus blocks. These two circuits are equivalent. A button is conected to a LED. In the first circuit, que connection is made using only the **label xx**. In the second, the label xx is connected to the label yy (for creating a kind of virtual wire) and then to the LED
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Wire-aux-04.png)
+
+
 TODO
 
 ## Copy: Copying a wire N times
