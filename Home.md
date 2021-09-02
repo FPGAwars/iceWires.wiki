@@ -102,6 +102,22 @@ The sufix **-all** is used for **joining all the input wires** into a Bus. For e
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Join-04.png)
 
+### Implementation
+
+As the Join blocks are foundamental, they all are implemented in **Verilog** (and not from other blocks), using `assign` statements
+
+For **example**,  the **Join-1-4** block is implemented with the following **verilog code**, were `i0` and `i1` are the input sub-bus and `o` is the output bus:
+
+```verilog
+
+```
+
+You can **double click** on the block for displaying its implementation:
+
+![]()
+
+### Example 3: Using the Bus-2-Join-all Block
+
 TODO
 
 # TODO
