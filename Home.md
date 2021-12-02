@@ -213,6 +213,8 @@ The implementation is done by connecting the inputs with a **Join** block. For e
 * Shift right, shift-left
 * Reversal
 * UINT
+* Examples
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
