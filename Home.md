@@ -208,14 +208,17 @@ The implementation is done by connecting the inputs with a **Join** block. For e
 
 ## Sign: Getting the sign bit
 
-The Most Signicant Bit of a **signed number** carries the **sign bit**: 0 means positivo, 1 means negative. This bit can be extracted easily by means of the **Sign block**
+The Most Signicant Bit of a **signed number** carries the **sign bit**: 0 means positivo, 1 means negative. This bit can be extracted easily by means of the **Sign block**. In this picture a **Sign-int8 block** is shown
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Sign-01.png)
 
+The **input** is an 8 bits signed number. The output is the **signed bit** (the Most significant Bit). You can find more Sign blocks for diferent sizes of signed number: 2, 3, 4 bits.... on the **Sign** menu 
 
+### Example 7: Showing the sign bit on a LED
 
 # TODO
 
+* Sign-int12, Sign-int16, sign-int20, Sign-int32
 * Shift right, shift-left
 * Reversal
 * UINT
