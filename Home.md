@@ -208,6 +208,12 @@ The implementation is done by connecting the inputs with a **Join** block. For e
 
 ## Sign: Getting the sign bit
 
+The Most Signicant Bit of a **signed number** carries the **sign bit**: 0 means positivo, 1 means negative. This bit can be extracted easily by means of the **Sign block**
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Sign-01.png)
+
+
+
 # TODO
 
 * Shift right, shift-left
