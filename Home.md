@@ -217,6 +217,16 @@ The **input** is an 8 bits signed number. The output is the **signed bit** (the 
 
 ### Example 7: Showing the sign bit on a LED
 
+In this example, the sign of an 8-bit number in displayed on the LED7
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Sign-02.png)
+
+### Implementation
+
+The Sign block is implemented with a Split block which extracts the most significant bit and ignore the rest of the bits:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Sign-03.png)
+
 # TODO
 
 * Sign-int12, Sign-int16, sign-int20, Sign-int32
