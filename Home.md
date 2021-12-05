@@ -23,6 +23,7 @@
     * [Example 7: Showing the sign bit on a LED](#example-7-showing-the-sign-bit-on-a-led)  
     * [Implementation](#implementation-4)  
   * [UINT: Extend unsigned int numbers](#uint-extend-unsigned-int-numbers)  
+    * [Example 8: Showing the two buttons on 8 LEDs](#example-8-showing-the-two-buttons-on-8-leds)  
  
    
 
