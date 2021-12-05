@@ -256,9 +256,10 @@ This block is implemented using a Join block, for adding the necesary 0s as the 
 
 # TODO
 
+* Uint16-8bits
+* Uint32-8bits
 * Shift right, shift-left
-* Reversal
-* Examples
+
 
 
 -------
