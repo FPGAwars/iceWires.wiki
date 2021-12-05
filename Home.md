@@ -261,6 +261,16 @@ The bits of the input number are mirrored. For example, the 4-bit number `abcd` 
 
 ### Example 9: Mirroring the bits of a number
 
+In this example the bits of the number `1100` are reversal and shown on the LEDs. The number shown is `0011` 
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Reversal-02.png)
+
+### Implementation
+
+This is the implementation of the 4-bits reversal block:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Reversal-03.png)
+
 # TODO
 
 * Shift right, shift-left
