@@ -231,6 +231,15 @@ The Sign block is implemented with a Split block which extracts the most signifi
 
 ## UINT: Extend unsigned int numbers
 
+A given number unsigned number of N bits is extended to a bigger size of N+K bits (K 0-bits are added as Most significant bits). For example, if the 2-bits number 11 is extended to 8 bits this is the result: the number 00000011. 6 zero-bits have been added to the left 
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Uint-01.png)
+
+In this example the input is a 2-bits number and the output the 8-bits extended number
+
+### Example 8: Showing the two buttons on 8 LEDs
+
+
 # TODO
 
 * Shift right, shift-left
