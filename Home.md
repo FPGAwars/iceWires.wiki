@@ -230,7 +230,7 @@ The Sign block is implemented with a Split block which extracts the most signifi
 
 # TODO
 
-* sign-int20, Sign-int32
+* Sign-int32
 * Shift right, shift-left
 * Reversal
 * UINT
