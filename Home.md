@@ -247,6 +247,12 @@ The two buttons are grouped into a 2-bit number. This number is **extended** to 
 
 ### Implementation
 
+This block is implemented using a Join block, for adding the necesary 0s as the Most significant bits
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Uint-03.png)
+
+## Reversal
+
 # TODO
 
 * Shift right, shift-left
