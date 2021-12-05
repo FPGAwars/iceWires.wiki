@@ -258,6 +258,8 @@ The bits of the input number are mirrored. For example, the 4-bit number `abcd` 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Reversal-01.png)
 
+### Example 9: Mirroring the bits of a number
+
 # TODO
 
 * Shift right, shift-left
