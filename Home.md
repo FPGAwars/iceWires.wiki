@@ -240,6 +240,11 @@ In this example the input is a 2-bits number and the output the 8-bits extended 
 
 ### Example 8: Showing the two buttons on 8 LEDs
 
+The two buttons are grouped into a 2-bit number. This number is **extended** to 8 bits and shown on the LEDs
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Uint-02.png)
+
+### Implementation
 
 # TODO
 
