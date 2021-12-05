@@ -251,7 +251,7 @@ This block is implemented using a Join block, for adding the necesary 0s as the 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Uint-03.png)
 
-## Reversal
+## Reversal: Reversing the bits of a bus
 
 # TODO
 
