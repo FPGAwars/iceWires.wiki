@@ -228,11 +228,12 @@ The Sign block is implemented with a Split block which extracts the most signifi
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Sign-03.png)
 
+## UINT: Extend unsigned int numbers
+
 # TODO
 
 * Shift right, shift-left
 * Reversal
-* UINT
 * Examples
 
 
