@@ -25,6 +25,7 @@
   * [UINT: Extend unsigned int numbers](#uint-extend-unsigned-int-numbers)  
     * [Example 8: Showing the two buttons on 8 LEDs](#example-8-showing-the-two-buttons-on-8-leds)  
     * [Implementation](#implementation-5)  
+  * [Reversal: Reversing the bits of a Bus](#reversal-reversing-the-bits-of-a-bus)  
  
    
 
