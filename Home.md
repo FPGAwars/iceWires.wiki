@@ -26,6 +26,7 @@
     * [Example 8: Showing the two buttons on 8 LEDs](#example-8-showing-the-two-buttons-on-8-leds)  
     * [Implementation](#implementation-5)  
   * [Reversal: Reversing the bits of a Bus](#reversal-reversing-the-bits-of-a-bus)  
+    * [Example 9: Mirroring the bits of a number](#example-9-mirroring-the-bits-of-a-number)  
  
    
 
