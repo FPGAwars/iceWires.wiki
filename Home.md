@@ -22,6 +22,7 @@
   * [Sign: Getting the sign bit](https://github.com/FPGAwars/iceWires/wiki#sign-getting-the-sign-bit)  
     * [Example 7: Showing the sign bit on a LED](#example-7-showing-the-sign-bit-on-a-led)  
     * [Implementation](#implementation-4)  
+  * [UINT: Extend unsigned int numbers](#uint-extend-unsigned-int-numbers)  
  
    
 
