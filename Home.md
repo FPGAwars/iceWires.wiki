@@ -234,7 +234,7 @@ The Sign block is implemented with a Split block which extracts the most signifi
 
 ## UINT: Extend unsigned int numbers
 
-A given number unsigned number of N bits is extended to a bigger size of N+K bits (K 0-bits are added as Most significant bits). For example, if the 2-bits number 11 is extended to 8 bits this is the result: the number 00000011. 6 zero-bits have been added to the left 
+A given unsigned number of N bits is extended to a bigger size of N+K bits (K 0-bits are added as Most significant bits). For example, if the 2-bits number 11 is extended to 8 bits this is the result: the number 00000011. 6 zero-bits have been added to the left 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Uint-01.png)
 
@@ -253,6 +253,10 @@ This block is implemented using a Join block, for adding the necesary 0s as the 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Uint-03.png)
 
 ## Reversal: Reversing the bits of a bus
+
+The bits of the input number are mirrored. For example, the 4-bit number `abcd` is outputed as the `dcba` number
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Reversal-01.png)
 
 # TODO
 
