@@ -272,6 +272,12 @@ This is the implementation of the 4-bits reversal block:
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Reversal-03.png)
 
+## Shift blocks
+
+These are blocks for **shifting the bits** to the **right** or to the **left**. The two basic blocks just shift 1 bit:
+
+(Picture)
+
 # TODO
 
 * Shift right, shift-left
