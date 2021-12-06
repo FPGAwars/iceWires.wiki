@@ -27,6 +27,7 @@
     * [Implementation](#implementation-5)  
   * [Reversal: Reversing the bits of a Bus](#reversal-reversing-the-bits-of-a-bus)  
     * [Example 9: Mirroring the bits of a number](#example-9-mirroring-the-bits-of-a-number)  
+    * [Implementation](#implementation-6)  
  
    
 
