@@ -289,6 +289,12 @@ If the same number is **shifted 1 bit to the right** and a 0 inserted as it Most
 
 ### Example 10: Shifting a 4-bits number to the right
 
+In this example the 4-bit number `1100` is shifted 1 bit to the right (an a 0 inserted as the MSB). The result is displayed on the LEDs 0-3
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-03.png)
+
+### Implementation
+
 # TODO
 
 * Shift right, shift-left
