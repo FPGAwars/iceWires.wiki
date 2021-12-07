@@ -29,6 +29,7 @@
     * [Example 9: Mirroring the bits of a number](#example-9-mirroring-the-bits-of-a-number)  
     * [Implementation](#implementation-6)  
   * [Shift blocks](#shift-blocks)  
+  
  
    
 
@@ -275,9 +276,11 @@ This is the implementation of the 4-bits reversal block:
 
 ## Shift blocks
 
-These are blocks for **shifting the bits** to the **right** or to the **left**. The two basic blocks just shift 1 bit:
+These are blocks for **shifting the bits** to the **right** or to the **left**. The two **basic blocks** just shift 1 bit. In this picture you can see the **shift-left** (SL1) and **shift-right** (SR1) blocks for 4-bits numbers:
 
-(Picture)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-01.png)
+
+
 
 # TODO
 
