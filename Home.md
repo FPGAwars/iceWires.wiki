@@ -30,6 +30,7 @@
     * [Implementation](#implementation-6)  
   * [Shift blocks](#shift-blocks)  
     * [Example 10: Shifting a 4 bits number to the right](#example-10-shifting-a-4-bits-number-to-the-right)  
+    * [Implementation](#implementation-7)  
   
  
    
