@@ -306,9 +306,6 @@ And this is the implementation for the **4-bits shift-left 1** block:
 
 # TODO
 
-* Shift right, shift-left
-
-
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
