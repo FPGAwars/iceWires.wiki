@@ -280,7 +280,11 @@ These are blocks for **shifting the bits** to the **right** or to the **left**. 
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-01.png)
 
+Let's use this 4-bits number as an example: `1010` (Whish is 10 in decimal). When it is **shifted 1 bit to the left** and a 0 inserted as its Less significant bit (LSB), the 4-bits result is `0100`. The previous MSB was 1
 
+If the same number is **shifted 1 bit to the right** and a 0 inserted as it Most significant bit (MSB), the 4-bits result is `0101`. The previous LSB was 0
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-02.png)
 
 # TODO
 
