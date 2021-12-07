@@ -29,6 +29,7 @@
     * [Example 9: Mirroring the bits of a number](#example-9-mirroring-the-bits-of-a-number)  
     * [Implementation](#implementation-6)  
   * [Shift blocks](#shift-blocks)  
+    * [Example 10: Shifting a 4 bits number to the right](#example-10-shifting-a-4-bits-number-to-the-right)  
   
  
    
