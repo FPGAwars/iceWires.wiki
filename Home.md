@@ -286,6 +286,8 @@ If the same number is **shifted 1 bit to the right** and a 0 inserted as it Most
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-02.png)
 
+### Example 10: Shifting a 4-bits number to the right
+
 # TODO
 
 * Shift right, shift-left
