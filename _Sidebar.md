@@ -3,5 +3,3 @@
 ### [ICESTUDIO](https://github.com/FPGAwars/icestudio/wiki)  
 
 # iceWires Collection
-
-TODO
