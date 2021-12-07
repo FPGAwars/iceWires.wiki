@@ -296,13 +296,13 @@ In this example the 4-bit number `1100` is shifted 1 bit to the right (an a 0 in
 
 ### Implementation
 
-The implementation of the **shift** blocks is done using **Split** and **Join** blocks. This is the implementation for the 4-bits shift-right block:
+The implementation of the **shift** blocks is done using **Split** and **Join** blocks. This is the implementation for the **4-bits shift-right 1** block:
 
-(Picture)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-04.png)
 
-And this is the implementation for the 4-bits shift-left register:
+And this is the implementation for the **4-bits shift-left 1** block:
 
-(Picture)
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-05.png)
 
 # TODO
 
