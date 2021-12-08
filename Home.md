@@ -304,6 +304,12 @@ And this is the implementation for the **4-bits shift-left 1** block:
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Shift-05.png)
 
+# Translations
+
+The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/translations-01.png)
+
 # TODO
 
 
