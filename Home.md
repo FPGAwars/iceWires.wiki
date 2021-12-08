@@ -35,7 +35,15 @@
 * [Organization of the collection](#organization-of-the-collection)  
 * [Creating new blocks](#creating-new-blocks)  
  
-   
+# Youtube Videos
+
+All the documentation is in English, except these videos which are in Spanish
+
+**Click** on the images to see the **videos in Youtube**
+
+## Video 1: xxx
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()   
 
 # Introduction
 
