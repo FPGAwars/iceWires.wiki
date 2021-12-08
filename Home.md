@@ -313,7 +313,7 @@ The collection can be translated to any language. Any translation is very welcom
 
 # Organization of the collection
 
-The Organization of this collections is exactly the same than all the other collections. It consist of the following **folders**:
+The **Organization of this collections** is exactly the same than all the other collections. It consist of the following **folders**:
 
 * `blocks`: This is were the **icestudio blocks** are located, with all the elements of the collection, organized by subfolders
 * `examples`: Circuit examples ready to use in Icestudio. Inside this examples there are some **special elements**:
