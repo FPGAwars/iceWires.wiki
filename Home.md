@@ -32,6 +32,7 @@
     * [Example 10: Shifting a 4 bits number to the right](#example-10-shifting-a-4-bits-number-to-the-right)  
     * [Implementation](#implementation-7)  
 * [Translations](#translations)  
+* [Organization of the collection](#organization-of-the-collection)  
  
    
 
