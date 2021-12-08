@@ -342,46 +342,19 @@ There are 3 **Index files**:
 
 # Creating new blocks
 
-You can easily create **new constants** from the current blocks. Just follow these steps:
+You can easily create **new blocks** from the current blocks. You can [follow the instructions given for the icek collection](https://github.com/FPGAwars/iceK/wiki#creating-new-constants), but applied to the modules of this collection. This is the **summary of the steps** to follow:
 
-1. **Place a constant** similar to the one you would like to create. Image you want to add the 5-bits constant 31: Select for example the 5-bits 0 constant from Bus/Bus-05/value-0 and place it on a circuit
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-01.png)  
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-02.png)  
-
-2. Select the block and click on **Edit/Copy** (or press Ctrl-C)
-
-3. Click on **Edit/Clone**. It will create an **indepent** copy of the block
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-03.png)  
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-04.png)  
-
-4. Doble click on the new block for going **inside** it
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-05.png)
-
-5. Click on the **top-right lock** for editing the block
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-06.png)  
-
-6. **Write the new value* for the constant. In this example we will use the value 31
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-07.png)  
-
+1. **Place a block** similar to the one you would like to create  
+2. Select the block and click on **Edit/Copy** (or press Ctrl-C)  
+3. Click on **Edit/Clone**. It will create an **indepent** copy of the block  
+4. Doble click on the new block for going **inside** it  
+5. Click on the **top-right lock** for editing the block  
+6. Change the new module, adding whatever you need
 7. **Change** the block **description**, **version**, **name** and **icon**. Click on **Edit/Project information** and change the data. For updating the icon you should first have the icon in SVG and then open it from the Project information window
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-08.png)  
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-09.png)  
-
 8. Finished. Click on OK and then on the lock. Your new block is ready!
-
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-10.png)
-
 9. The NEW BLOCK IS NOT in the collection YET!
 
-**NOTE** that this new block has not been saved into the iceK collection. It is available for you to use in your circuits, or copy and paste to other circutis. If you want to save it into some folder, or into another collection, **enter into the block** again and click on **File/Save as**. Select the folder were you want to save it and click on OK. If it was saved in the **block folder** of another collection, it will be available the next time you run icestudio and open that collection. Or you can click on **Tools/Collection/Reload** and it will be available in that collection
+**NOTE** that this new block has not been saved into any collection yet. It is available for you to use in your circuits, or copy and paste to other circutis. If you want to save it into some folder, or into another collection, **enter into the block** again and click on **File/Save as**. Select the folder were you want to save it and click on OK. If it was saved in the **block folder** of another collection, it will be available the next time you run icestudio and open that collection. Or you can click on **Tools/Collection/Reload** and it will be available in that collection
 
 # Contributing to the collection
 
@@ -389,17 +362,17 @@ Contributions are welcome! 😀️
 
 You can contribute in different manners:
 
-* **Adding new constants**. Maybe you would like to add the constants you need for your circuits and **share them** with the **community**
+* **Adding new blocks**. Maybe you would like to add your split or join blocks adapted to your needs and **share them** with the **community**
 * **Translating** the collection to your language
 * **Migrating** the examples to more boards
 
 These are the **steps to follow** for contributing:
 
-1. Fork the icek repo into your github account
+1. Fork the icewires repo into your github account
 2. Clone it to your computer
 3. Install the collection as an external collection, so that you can access it from icestudio (See: [Other uses: External collection](#other-uses-external-collections))
-4. Create your own constant (See [Creating new constants](#creating-new-constants))  
-5. Save it click on **Tools/Collection/Reload** for using it and testing it
+4. Create your own block (See [Creating new blocks](#creating-new-blocks))  
+5. Save it and click on **Tools/Collection/Reload** for using it and testing it
 6. Commit and push to your repo
 7. Emit a pull request
 
