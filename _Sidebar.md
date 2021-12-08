@@ -2,4 +2,7 @@
 
 ### [ICESTUDIO](https://github.com/FPGAwars/icestudio/wiki)  
 
-# iceWires Collection
+# Collections
+
+* [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
+* [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses 
