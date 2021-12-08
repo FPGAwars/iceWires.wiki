@@ -325,9 +325,19 @@ The **Organization of this collections** is exactly the same than all the other 
 * `wiki`: Images used in this wiki
 
 
-This is the **00-Index.ice**:
+There are 3 **Index files**:
+
+* **00-Index.ice**:
 
 ![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/organization-01.png)
+
+* **01-Index.ice**:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/organization-02.png)
+
+* **02-Index.ice**:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/organization-03.png)
 
 # TODO
 
