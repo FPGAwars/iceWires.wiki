@@ -324,6 +324,11 @@ The **Organization of this collections** is exactly the same than all the other 
 * `locale`: Folder with the English texts and their translation into other languages
 * `wiki`: Images used in this wiki
 
+
+This is the **00-Index.ice**:
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/organization-01.png)
+
 # TODO
 
 
