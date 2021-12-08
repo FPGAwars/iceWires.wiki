@@ -44,6 +44,8 @@ All the documentation is in English, except these videos which are in Spanish
 
 ## Video 1: xxx
 
+TODO
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()   
 
 # Introduction
