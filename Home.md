@@ -33,6 +33,7 @@
     * [Implementation](#implementation-7)  
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
+* [Creating new blocks](#creating-new-blocks)  
  
    
 
