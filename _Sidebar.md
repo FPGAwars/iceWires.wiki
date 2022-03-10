@@ -7,4 +7,5 @@
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
 * [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses 
 * [IceIO](https://github.com/FPGAwars/iceIO/wiki): FPGA IO-pins  
-* [IceGates](https://github.com/FPGAwars/iceGates/wiki)
+* [IceGates](https://github.com/FPGAwars/iceGates/wiki): Logic gates  
+* [IceMux](https://github.com/FPGAwars/iceMux/wiki): Muxes and Demuxes  
